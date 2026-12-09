@@ -1,6 +1,9 @@
 # Portfólio Profissional
 
 Site portfólio em **HTML5, CSS3 e JavaScript puro**, sem frameworks e sem dependências. Pronto para o **GitHub Pages**.
+## 🌐 Acesse o projeto
+
+**[Visualizar meu portfólio online](https://juniorbrito777.github.io/portfolio-profissional/)
 
 ## Estrutura
 
