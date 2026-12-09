@@ -11,7 +11,7 @@ Site portfólio em **HTML5, CSS3 e JavaScript puro**, sem frameworks e sem depen
 portfolio-profissional/
 ├── index.html
 ├── README.md
-└── assets/
+└── ativos/
     ├── css/style.css
     ├── js/script.js
     └── img/
