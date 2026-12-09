@@ -19,6 +19,15 @@ portfolio-profissional/
         └── (perfil.jpg e favicon.svg)
 ```
 
+## ✨ Características
+
+- Design responsivo para computadores e dispositivos móveis.
+- Interface desenvolvida com HTML5, CSS3 e JavaScript.
+- Apresentação de informações pessoais e profissionais.
+- Organização dos arquivos em pastas específicas.
+- Galeria de imagens dos projetos.
+- Publicação gratuita pelo GitHub Pages.
+
 ## Personalizar
 
 1. Todos os textos, links e a foto já estão preenchidos com os dados do cliente. Para mudar algo, edite o `index.html`.
