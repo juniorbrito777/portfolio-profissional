@@ -22,9 +22,9 @@ portfolio-profissional/
 ## Personalizar
 
 1. Todos os textos, links e a foto já estão preenchidos com os dados do cliente. Para mudar algo, edite o `index.html`.
-2. Para trocar o e-mail que recebe as mensagens do formulário, edite a constante `MEU_EMAIL` no `assets/js/script.js`.
-3. A foto de perfil é `assets/img/perfil.jpg` (quadrada, 800x800). As fotos do projeto ficam em `assets/img/petjunior/`; se tiver um print da tela do site PetJunior, ele pode substituir `hero.jpg` como capa do projeto.
-4. Todos os caminhos são **relativos** (`./assets/...`), então nada quebra ao subir para o GitHub.
+2. Para trocar o e-mail que recebe as mensagens do formulário, edite a constante `MEU_EMAIL` no `ativos/js/script.js`.
+3. A foto de perfil é `ativos/img/perfil.jpg` (quadrada, 800x800). As fotos do projeto ficam em `ativos/img/petjunior/`; se tiver um print da tela do site PetJunior, ele pode substituir `hero.jpg` como capa do projeto.
+4. Todos os caminhos são **relativos** (`./ativoss/...`), então nada quebra ao subir para o GitHub.
 
 ## Publicar no GitHub Pages (menos de 3 minutos)
 
